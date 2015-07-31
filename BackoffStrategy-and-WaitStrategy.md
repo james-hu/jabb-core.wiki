@@ -1,6 +1,6 @@
 # WaitStrategy
 
-Thread.sleep(...) has been used by people for many years. The goal is just to pause the execution of the code, wait a while, then resume. There are in fact other means to achieve the same goal. That's why there is the `WaitStrategy` interface. It hides the actual implementation.
+`Thread.sleep(long durationInMillis)` has been used by people for many years. The goal is just to pause the execution of the code, wait a while, then resume. There are in fact other means to achieve the same goal. That's why there is the `WaitStrategy` interface. It hides the actual implementation.
 
 # BackoffStrategy
 
